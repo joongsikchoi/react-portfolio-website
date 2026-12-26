@@ -22,7 +22,7 @@ function Home() {
           </h1>
           <p className="hero-lead">
             가천대학교에서 컴퓨터공학과 응용통계학을 함께 공부하는 최중식입니다. 금융 데이터와 AI
-            리스크를 다루는 프로젝트를 해 왔고, 팀에서는 팀장이나 PM을 맡았습니다.
+            리스크를 다루는 프로젝트를 해 왔고, 팀에서는 팀장과 백엔드를 맡았습니다.
           </p>
           <div className="hero-actions">
             <Link to="/about/essay" className="btn btn-primary">자기소개서 읽기</Link>
