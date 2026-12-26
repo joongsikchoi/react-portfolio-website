@@ -18,7 +18,7 @@ function Activity() {
         {
           heading: "봉사",
           items: [
-            "인도네시아 해외 IT 교육봉사",
+            "인도네시아 해외 IT 교육봉사 (2025.07 – 2025.08): 대학에서 AI, Python, Word, Excel, PowerPoint 5과목을 가르쳤습니다.",
             "D.I.Y 봉사활동 기획·실천",
           ],
         },
